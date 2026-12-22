@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+
+# Airflow (AIRFLOW_HOME = racine du projet)
+airflow.cfg
+airflow.db*
+logs/
+simple_auth_manager_passwords.json.generated
+
+# IDE
+.idea/
+.vscode/
